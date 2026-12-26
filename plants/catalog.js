@@ -53,7 +53,7 @@ const ROWS = [
   ["oregano", "אורגנו", "Origanum vulgare", "yard", "pot", 4, 12, POT, "dry", T],
   ["thyme", "קורנית (תימין)", "Thymus vulgaris", "yard", "pot", 4, 12, POT, "dry", S],
   ["verbena", "לואיזה (ורבנה לימונית)", "Aloysia", "yard", "ground", 3, 14, "כ-2 ליטר לשיח", "herb", T],
-  ["lemongrass", "עשב לימון (למונגראס)", "Cymbopogon citratus", "yard", "ground", 3, 10, "כ-3 ליטר לגוש", "herb", T],
+  ["lemongrass", "לימונית (עשב לימון)", "Cymbopogon citratus", "yard", "ground", 3, 10, "כ-3 ליטר לגוש", "herb", T],
   ["melissa", "מליסה", "Melissa officinalis", "yard", "pot", 2, 7, POT, "herb", S],
   ["parsley", "פטרוזיליה", "Petroselinum crispum", "yard", "pot", 2, 6, POT, "herb", T, "הסיכון הוא בכמות גדולה."],
   ["tomato", "עגבנייה", "Solanum lycopersicum", "yard", "ground", 2, 6, "כ-2 ליטר לשתיל", "garden", T, "הסיכון הוא בעלים, בגבעולים ובפרי ירוק."],
@@ -109,7 +109,7 @@ export const STARTERS = [
   { ...BLANK, name: "אזוב לימוני", place: "yard", rain: true, notes: "הזיהוי עוד לא ודאי, ולכן לא נקבעה תדירות." },
   { ...BLANK, ...pick("monstera"), place: "" },
   // המיקום של אלה עוד לא ידוע
-  ...["lavender", "basil", "wormwood", "sage", "strawberry"].map((k) => ({ ...BLANK, ...pick(k), place: "", soil: "" })),
+  ...["lavender", "basil", "wormwood", "sage", "strawberry", "lemongrass"].map((k) => ({ ...BLANK, ...pick(k), place: "", soil: "" })),
   { ...BLANK, ...pick("orange-young") },
   { ...BLANK, ...pick("orange") },
 ];
