@@ -107,7 +107,7 @@ const pick = (key) => { const { key: _, ...rest } = CATALOG.find((c) => c.key ==
 export const STARTERS = [
   { ...BLANK, ...pick("mint") },
   { ...BLANK, name: "אזוב לימוני", place: "yard", rain: true, notes: "הזיהוי עוד לא ודאי, ולכן לא נקבעה תדירות." },
-  { ...BLANK, ...pick("monstera"), place: "" },
+  { ...BLANK, ...pick("monstera"), place: "yard", soil: "", notes: "דצמבר 2026: חלק מהעלים חומים, אולי ממכת קור או חום." },
   // המיקום של אלה עוד לא ידוע
   ...["lavender", "basil", "wormwood", "sage", "strawberry", "lemongrass"].map((k) => ({ ...BLANK, ...pick(k), place: "", soil: "" })),
   { ...BLANK, ...pick("orange-young") },
