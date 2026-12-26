@@ -101,13 +101,13 @@ export const BLANK = {
   how: "", check: "", over: "", under: "", toxic: "unknown", toxicNote: "", notes: "",
 };
 
-const pick = (key) => { const { key: _, ...rest } = CATALOG.find((c) => c.key === key); return rest; };
+const pick = (key) => { const { key: species, ...rest } = CATALOG.find((c) => c.key === key); return { ...rest, species }; };
 
 // הצמחים שמופיעים בפתיחה הראשונה
 export const STARTERS = [
   { ...BLANK, ...pick("mint") },
-  { ...BLANK, name: "אזוב לימוני", place: "yard", rain: true, notes: "הזיהוי עוד לא ודאי, ולכן לא נקבעה תדירות." },
-  { ...BLANK, ...pick("monstera"), place: "yard", soil: "", notes: "דצמבר 2026: חלק מהעלים חומים, אולי ממכת קור או חום." },
+  { ...BLANK, name: "אזוב לימוני", place: "yard", rain: true, candidates: ["verbena", "melissa", "thyme"], notes: "הזיהוי עוד לא ודאי, ולכן לא נקבעה תדירות." },
+  { ...BLANK, ...pick("monstera"), place: "yard", rain: null, notes: "דצמבר 2026: חלק מהעלים חומים, אולי ממכת קור או חום." },
   // המיקום של אלה עוד לא ידוע
   ...["lavender", "basil", "wormwood", "sage", "strawberry", "lemongrass"].map((k) => ({ ...BLANK, ...pick(k), place: "", soil: "" })),
   { ...BLANK, ...pick("orange-young") },

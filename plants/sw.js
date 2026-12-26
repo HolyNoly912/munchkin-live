@@ -1,6 +1,6 @@
 // עבודה בלי אינטרנט. בכל עדכון של האפליקציה צריך להעלות את המספר.
 const PREFIX = "plants-app-", CACHE = PREFIX + "1";
-const FILES = ["./", "app.js", "logic.js", "catalog.js", "store.js", "style.css", "manifest.webmanifest", "icons/180.png", "icons/192.png", "icons/512.png"];
+const FILES = ["./", "app.js", "logic.js", "catalog.js", "store.js", "guide.js", "leaves.js", "art.js", "style.css", "fonts/frank-hebrew.woff2", "manifest.webmanifest", "icons/180.png", "icons/192.png", "icons/512.png"];
 
 self.addEventListener("install", (e) => e.waitUntil(
   caches.open(CACHE).then((c) => c.addAll(FILES.map((f) => new Request(f, { cache: "reload" })))).then(() => self.skipWaiting())));
